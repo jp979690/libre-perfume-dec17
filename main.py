@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision: gate limits re-checked before submission.
 """Entry for Kitchen Perfumery: An Inspired-by Libre Recipe."""
 import os
 
